@@ -1,0 +1,3 @@
+- Chỉ thêm video mẫu vào `kho-phong-cach`; hồ sơ phân tích do Claude tự tạo vào `phong-cach`.
+- Trong lời đọc có thể gọi sản phẩm là "cuốn lịch để bàn" hoặc "sổ tay công thức".
+- Khi ưu đãi thay đổi, chỉ sửa dòng giá theo báo cáo của người dùng.

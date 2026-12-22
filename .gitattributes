@@ -1,0 +1,4 @@
+# Giữ nguyên từng byte giữa Windows và Mac (raw/ là nguồn bất biến)
+* -text
+# Nhật ký chỉ ghi thêm ở cuối: giữ dòng của cả hai máy khi trộn
+log.md merge=union

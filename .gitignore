@@ -1,0 +1,15 @@
+# Trạng thái cửa sổ Obsidian: khác nhau trên từng máy, dễ gây xung đột
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+.obsidian/plugins/obsidian-git/obsidian_askpass.sh
+.trash/
+
+# File rác của hệ điều hành
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Cài đặt riêng và khóa bí mật
+.claude/settings.local.json
+.env

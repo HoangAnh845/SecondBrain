@@ -1,0 +1,15 @@
+{
+  "attachmentFolderPath": "raw/assets",
+  "newLinkFormat": "shortest",
+  "useMarkdownLinks": false,
+  "alwaysUpdateLinks": true,
+  "userIgnoreFilters": [
+    "templates/",
+    "raw/01-mkt-sach/2026-12-18-video-sach/",
+    "raw/02-he-thong-ai/2026-12-18-ai-thuc-chien/"
+  ],
+  "newFileLocation": "folder",
+  "newFileFolderPath": "raw/content",
+  "spellcheck": false,
+  "showLineNumber": false
+}
